@@ -33,6 +33,8 @@ from .routes import router
 from .validation_log import summarize_request_validation_body
 
 
+import utils.transport
+import utils.session
 def create_app(services: ApiServices) -> FastAPI:
     """Create the HTTP adapter around explicitly supplied runtime services."""
     app = FastAPI(title="Claude Code Proxy", version=package_version())
