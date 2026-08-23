@@ -15,6 +15,8 @@ from .child_process import cmd_fcc_server
 from .config import SmokeConfig, redacted
 
 
+import utils.transport
+import utils.session
 @dataclass(slots=True)
 class RunningServer:
     base_url: str
